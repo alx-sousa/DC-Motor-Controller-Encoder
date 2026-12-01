@@ -1,3 +1,11 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/alx-sousa/alx-sousa/c7053aff6499967ef2ccaa7a372e76adc2079974/assets/project-log.gif" alt="Animated project log visual accent" width="180" />
+  <p><b>DC MOTOR CONTROLLER  /  POTENCIA Y RETROALIMENTACIÓN</b></p>
+  <p><img src="https://img.shields.io/badge/12V_DC-16B9D4?style=flat-square&labelColor=08131F" alt="12V DC" /> <img src="https://img.shields.io/badge/DRV8871-476B9D?style=flat-square&labelColor=08131F" alt="DRV8871" /> <img src="https://img.shields.io/badge/ENCODER-B34C9A?style=flat-square&labelColor=08131F" alt="ENCODER" /></p>
+</div>
+
+---
+
 # DC Motor Controller with Encoder — REV A
 
 **Electrónica de potencia · Control de motores · Hardware embebido · Diseño PCB**
