@@ -1,3 +1,11 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/alx-sousa/alx-sousa/c7053aff6499967ef2ccaa7a372e76adc2079974/assets/project-log.gif" alt="Animated project log visual accent" width="180" />
+  <p><b>DC MOTOR CONTROLLER  /  POWER STAGE & FEEDBACK</b></p>
+  <p><img src="https://img.shields.io/badge/12V_DC-16B9D4?style=flat-square&labelColor=08131F" alt="12V DC" /> <img src="https://img.shields.io/badge/DRV8871-476B9D?style=flat-square&labelColor=08131F" alt="DRV8871" /> <img src="https://img.shields.io/badge/ENCODER_FEEDBACK-B34C9A?style=flat-square&labelColor=08131F" alt="ENCODER FEEDBACK" /></p>
+</div>
+
+---
+
 # DC Motor Controller with Encoder — REV A
 
 **Power Electronics · Motor Control · Embedded Hardware · PCB Design**
